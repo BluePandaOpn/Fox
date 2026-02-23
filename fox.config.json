@@ -1,0 +1,13 @@
+{
+  "version": "0.1.1",
+  "theme": "zen-neon",
+  "history_file": "C:/Users/ADMIN/.fox_shell_history",
+  "aliases": {
+    "ll": "Get-ChildItem",
+    "gs": "git status -sb"
+  },
+  "ui": {
+    "prompt_symbol": "❯",
+    "spinner": "dots"
+  }
+}
